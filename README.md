@@ -7,6 +7,8 @@ objective it values.
 
 **[Try the deployed agent](https://commonground-nyc-1053619589756.us-east1.run.app)**
 
+**Next stage:** [CommonGround NYC Research](https://github.com/rf2960/commonground-nyc-research) extends this agent with parallel research, source-backed recommendations, and a bounded follow-up when the first cafe shortlist fails.
+
 The product question is deliberately human rather than geometric: *who carries the
 cost of getting everyone together?* CommonGround shows the fairest area, the fastest
 area, and the strongest cafe option side by side, including how much travel time a
